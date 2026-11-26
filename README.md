@@ -13,3 +13,6 @@ An automated Sales & MIS Reporting workbook built in Microsoft Excel to analyze 
 - **Order Classification:** `IF` formula to categorize orders as `Highest` (>50,000) vs `Lowest`.
 - **Dynamic Lookup Tool:** Live `VLOOKUP` search box to fetch `Product` and `Net_Amount` using any `Order_ID`.
 - **Interactive Dashboard:** Pivot Table and Data-Labeled Pie Chart connected to a **Salesperson Slicer** for one-click filtering.
+## Dashboard Preview
+![Sales Data & Formulas](01_Sales_Data_and_VLOOKUP_Summary.png)
+![Interactive Pivot Dashboard](02_Interactive_Pivot_Slicer_Dashboard.png)
